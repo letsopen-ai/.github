@@ -1,4 +1,10 @@
-# letsopen-ai
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../brand/wordmark-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../brand/wordmark-light.svg">
+    <img alt="letsopen.ai" src="../brand/wordmark-light.svg" width="240">
+  </picture>
+</p>
 
 **Tinyware, openly built.**
 

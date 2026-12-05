@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="letsopen.ai">
+  <style>
+    .hinge { fill: #15181C; }
+    .core { fill: #17A673; }
+    @media (prefers-color-scheme: dark) {
+      .hinge { fill: #EEF1F4; }
+    }
+  </style>
+  <path class="hinge" d="M32 88L68 88L68 188L168 188L168 224L32 224Z"/>
+  <path class="hinge" d="M224 168L188 168L188 68L88 68L88 32L224 32Z"/>
+  <rect class="core" x="108" y="108" width="40" height="40" rx="6"/>
+</svg>
