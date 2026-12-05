@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="letsopen.ai">
+  <title>letsopen.ai</title>
+  <rect width="512" height="512" fill="#15181C"/>
+  <g transform="translate(88 88) scale(1.3125)">
+    <path fill="#EEF1F4" d="M32 88L68 88L68 188L168 188L168 224L32 224Z"/>
+    <path fill="#EEF1F4" d="M224 168L188 168L188 68L88 68L88 32L224 32Z"/>
+    <rect x="108" y="108" width="40" height="40" rx="6" fill="#17A673"/>
+  </g>
+</svg>

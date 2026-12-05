@@ -1,9 +1,46 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #15181c;
+  --link: #0d7a54;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15181c;
+    --fg: #eef1f4;
+    --link: #34c792;
+  }
+}
+
 body {
   max-width: 42rem;
   margin: 3rem auto;
   padding: 0 1.25rem;
+  background-color: var(--bg);
+  color: var(--fg);
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.6;
+}
+
+.site-header {
+  margin-bottom: 1.25rem;
+}
+
+.brand-wordmark {
+  display: block;
+  width: 204px;
+  height: auto;
+  margin-left: -12px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.16em;
 }
 
 li + li {
